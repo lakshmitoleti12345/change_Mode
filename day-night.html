@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .container{
+      background-color: #f4f4f4;
+      width:100vw;
+      height:100vh
+    }
+    button{
+      background-color: black;
+      color:white;
+      padding:10px;
+      border-radius: 5px;
+
+    }
+  </style>
+</head>
+<body style="text-align: center;">
+  <div class="container">
+   <h1 id="day">☀️☀️☀️☀️☀️☀️ DAY MODE ☀️☀️☀️☀️☀️☀️</h1>
+   <h2>Welcome to day Mode Guys</h2>
+   <h3>🌞🌞🌞🌞🌞🌞🌞🌞🌞🌞</h3>
+   <h3>🌞🌞🌞🌞🌞🌞🌞🌞🌞🌞</h3>
+   <h3>🌞🌞🌞🌞🌞🌞🌞🌞🌞🌞</h3>
+   <h3>🌞🌞🌞🌞🌞🌞🌞🌞🌞🌞</h3>
+   <button onclick="modechange()">Night Mode</button>
+  </div>
+  <script>
+    function modechange(){
+      let a=document.getElementById('day')
+      a.innerHTML=' 🌛🌛🌛🌛🌛🌛Night Mode 🌛🌛🌛🌛🌛🌛'
+      a.style.color='white'
+      let b=document.getElementsByClassName('container')
+      b[0].style.backgroundColor = "black";
+      let c=document.getElementsByTagName('button')
+      c[0].style.backgroundColor='white';
+      c[0].style.color='black'
+      let d=document.getElementsByTagName('h2')
+      d[0].innerHTML='Hello guys welcome to Night Mode'
+      d[0].style.color='White'
+      let e=document.querySelectorAll('h3')
+      for(let i=0;i<3;i++){
+        e[i].textContent='🌛🌛🌛🌛🌛🌛🌛🌛'
+      }
+    }
+  </script>
+</body>
+</html>
